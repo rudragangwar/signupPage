@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ultimate Login UI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background Particles -->
+<div class="bg">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<div class="container">
+    <input type="checkbox" id="toggle">
+
+    <div class="card">
+
+        <!-- Login -->
+        <div class="form login">
+            <h2>Login</h2>
+
+            <div class="inputBox">
+                <input type="text" required>
+                <span>Username</span>
+            </div>
+
+            <div class="inputBox">
+                <input type="password" required>
+                <span>Password</span>
+            </div>
+
+            <button>Login</button>
+
+            <p>Don't have account? 
+                <label for="toggle">Signup</label>
+            </p>
+        </div>
+
+        <!-- Signup -->
+        <div class="form signup">
+            <h2>Signup</h2>
+
+            <div class="inputBox">
+                <input type="text" required>
+                <span>Name</span>
+            </div>
+
+            <div class="inputBox">
+                <input type="email" required>
+                <span>Email</span>
+            </div>
+
+            <div class="inputBox">
+                <input type="password" required>
+                <span>Password</span>
+            </div>
+
+            <button>Signup</button>
+
+            <p>Already have account? 
+                <label for="toggle">Login</label>
+            </p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
